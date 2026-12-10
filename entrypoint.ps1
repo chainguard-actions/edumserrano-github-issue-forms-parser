@@ -14,8 +14,7 @@ function Main()
     exit $LASTEXITCODE
   }
 
-  $random = Get-Random
-  $delimiter = "EOF_$random"
+  $delimiter = "EOF_" + [guid]::NewGuid().ToString('N')
   Write-Output "parsed-issue<<$delimiter" >> $env:GITHUB_OUTPUT
   Write-Output $output >> $env:GITHUB_OUTPUT
   Write-Output $delimiter >> $env:GITHUB_OUTPUT

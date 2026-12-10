@@ -1,0 +1,12 @@
+{
+  "owner": "edumserrano",
+  "repo": "github-issue-forms-parser",
+  "version": "v1.3.7",
+  "path": "action-local",
+  "commit_sha": "f4e7864950f591c91ddd5215592484a4c789cebd",
+  "url": "https://github.com/edumserrano/github-issue-forms-parser",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
+}
