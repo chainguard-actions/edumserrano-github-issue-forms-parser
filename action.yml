@@ -15,7 +15,7 @@ outputs:
     description: 'The parsed issue form as a JSON string.'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/edumserrano/github-issue-forms-parser:v1@sha256:6765a9c7aa830a55666b94af5f354728355167c65f9697e46a782e51eaf8da97'
+  image: "docker://ghcr.io/edumserrano/github-issue-forms-parser:v1@sha256:b8548c7c3707e0f75f1be987de231f7d36b21c28ad962a1db3d6337a0c5f6048"
   args:
     - parse-issue-form
     - --template-filepath
